@@ -44,7 +44,8 @@
   </div>
 
   <script>
-    var NGROK_URL = 'https://shrug-snowdrop-buddy.ngrok-free.dev';
+    // Redirección provisional al túnel de la segunda cuenta de ngrok.
+    var NGROK_URL = 'https://matrilineal-apolonia-sweatless.ngrok-free.dev';
     var currentPath = window.location.pathname.replace(/^\/qr-redirect/, '') || '/';
     var fullParams = window.location.search || '';
     window.location.href = NGROK_URL + currentPath + fullParams;
